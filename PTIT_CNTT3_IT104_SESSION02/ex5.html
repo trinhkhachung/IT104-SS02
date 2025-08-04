@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const phoneBooks = [];
+
+        function addContact(name, phone, email) {
+            phoneBooks.push({ name, phone, email });
+        }
+
+        function displayContact() {
+            phoneBooks.forEach((contact, index) => {
+                console.log(`#${index + 1} - ${contact.name} | ${contact.phone} | ${contact.email}`);
+            });
+        }
+        addContact("Nam", "0901234567", "nam@example.com");
+        addContact("Lan", "0987654321", "lan@example.com");
+
+        displayContact();
+
+</script>
+</html>
